@@ -19,3 +19,5 @@
 7、学习成本低、效率高。
 
 8、有丰富的文档，参见：（[http://osgi.jxtech.net](http://osgi.jxtech.net)）
+
+9、演示地址：[http://demo.jxtech.net](http://demo.jxtech.net)  用户名：admin  密码：123456
