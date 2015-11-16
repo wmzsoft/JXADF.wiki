@@ -6,7 +6,7 @@
 
 1、基于OSGi、J2EE
 
-2、插件集市（[http://osgi.jxtech.net](http://osgi.jxtech.net)）中有丰富的插件。
+2、插件集市（[http://osgi.help](http://osgi.help)）中有丰富的插件。
 
 3、前端代码（界面、CSS、JS、图片等）、后端代码（JAVA业务逻辑、SQL脚本【只需要提供一种数据库脚本，在安装时会根据数据库类型自动转换】）全部打包在一个Bundle（JAR）中，分发、测试、积累、部署都十分方便。
 
@@ -18,6 +18,6 @@
 
 7、学习成本低、效率高。
 
-8、有丰富的文档，参见：（[http://osgi.jxtech.net](http://osgi.jxtech.net)）
+8、有丰富的文档，参见：（[http://osgi.help](http://osgi.help)）
 
-9、演示地址：[http://demo.jxtech.net](http://demo.jxtech.net)  用户名：admin  密码：123456
+9、演示地址：[http://demo.osgi.help](http://demo.osgi.help)  用户名：admin  密码：123456
